@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Document</title>
+</head>
+<body>
+  <h2>Создание нового поста</h2>
+  <form id="postForm">
+    <input type="number" name="userId" id="userId" placeholder="User ID" required /><br>
+    <input type="text" name="title" id="title" placeholder="Title" required /><br>
+    <textarea name="body" id="body" placeholder="Body" required></textarea><br>
+    <button type="submit">Добавить пост</button>
+  </form>
+
+  <div id="status"></div>
+  <div id="responseData"></div>
+
+  <script src="./main.js"></script>
+</body>
+</html>
